@@ -52,8 +52,8 @@ public class ComponentsPage {
     }
 
     public boolean isCartPageLoaded() {
-        return page.url().contains(testData.route("cart"))
-                && testData.expected("cartTitle").equals(page.locator(TITLE).innerText().trim());
+        return Waits.visible(page.locator(TITLE, new Page.LocatorOptions().setHasText(testData.expected("cartTitle"))))
+                && page.url().contains(testData.route("cart"));
     }
 
     @Step("Open side menu")

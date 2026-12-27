@@ -37,7 +37,7 @@ public class LoginPage {
     // Checks whether the login screen is visible.
     @Step("Validate that the login screen is loaded")
     public boolean isLoaded() {
-        return page.locator(LOGIN_CONTAINER).isVisible();
+        return Waits.visible(page.locator(LOGIN_CONTAINER));
     }
 
     @Step("Validate login button is visible")
@@ -181,7 +181,8 @@ public class LoginPage {
     public long loginWithPerformanceGlitchUserAndMeasureDurationMs() {
         long start = System.nanoTime();
         loginWithPerformanceGlitchUser();
-        page.waitForURL("**" + testData.route("inventory"));
+        // The URL can change before the products appear, so the time is measured until they are visible.
+        page.locator("[data-test='inventory-list']").waitFor();
         long end = System.nanoTime();
         return (end - start) / 1_000_000;
     }

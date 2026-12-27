@@ -152,9 +152,9 @@ public class HomePage {
     // Validates the main Home/Inventory load state.
     @Step("Validate Home/Inventory is loaded")
     public boolean isLoaded() {
-        return page.url().contains(testData.route("inventory"))
-                && page.locator(INVENTORY_LIST).isVisible()
-                && testData.expected("homeTitle").equals(page.locator(TITLE).innerText().trim());
+        return Waits.visible(page.locator(TITLE, new Page.LocatorOptions().setHasText(testData.expected("homeTitle"))))
+                && Waits.visible(page.locator(INVENTORY_LIST))
+                && page.url().contains(testData.route("inventory"));
     }
 
     // Counts how many products are listed.
@@ -229,7 +229,9 @@ public class HomePage {
 
     @Step("Validate product details page is loaded")
     public boolean isProductDetailsLoaded() {
-        return page.url().contains(testData.route("productDetails"))
+        return Waits.visible(page.locator(BACK_TO_PRODUCTS_BUTTON))
+                && Waits.hidden(page.locator(INVENTORY_LIST))
+                && page.url().contains(testData.route("productDetails"))
                 && page.locator(PRODUCT_NAME).isVisible()
                 && page.locator(PRODUCT_DESC).isVisible()
                 && page.locator(PRODUCT_PRICE).isVisible();
@@ -461,8 +463,8 @@ public class HomePage {
 
     // Validates whether cart page is loaded.
     public boolean isCartPageLoaded() {
-        return page.url().contains(testData.route("cart"))
-                && testData.expected("cartTitle").equals(page.locator(TITLE).innerText().trim());
+        return Waits.visible(page.locator(TITLE, new Page.LocatorOptions().setHasText(testData.expected("cartTitle"))))
+                && page.url().contains(testData.route("cart"));
     }
 
     // Opens side hamburger menu.
