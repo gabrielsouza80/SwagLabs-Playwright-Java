@@ -2,9 +2,9 @@
 
 End-to-end web test automation framework for SauceDemo, built with Java 21, Playwright, JUnit 5, and Allure.
 
-- Repository: https://github.com/gabrielsouza80/playwright-java-saucedemo
-- Online Allure report: https://gabrielsouza80.github.io/playwright-java-saucedemo/
-- Single-file Allure report: https://gabrielsouza80.github.io/playwright-java-saucedemo/single-file/index.html
+- Repository: https://github.com/gabrielsouza80/SwagLabs-Playwright-Java
+- Online Allure report: https://gabrielsouza80.github.io/SwagLabs-Playwright-Java/
+- Single-file Allure report: https://gabrielsouza80.github.io/SwagLabs-Playwright-Java/single-file/index.html
 
 ## Table of contents
 

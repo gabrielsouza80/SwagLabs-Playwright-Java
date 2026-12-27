@@ -11,12 +11,12 @@
 
   <name>playwright-java-saucedemo</name>
   <description>End-to-end web automation project for SauceDemo using Playwright, JUnit 5, and Allure.</description>
-  <url>https://github.com/gabrielsouza80/playwright-java-saucedemo</url>
+  <url>https://github.com/gabrielsouza80/SwagLabs-Playwright-Java</url>
 
   <scm>
-    <url>https://github.com/gabrielsouza80/playwright-java-saucedemo</url>
-    <connection>scm:git:https://github.com/gabrielsouza80/playwright-java-saucedemo.git</connection>
-    <developerConnection>scm:git:ssh://git@github.com/gabrielsouza80/playwright-java-saucedemo.git</developerConnection>
+    <url>https://github.com/gabrielsouza80/SwagLabs-Playwright-Java</url>
+    <connection>scm:git:https://github.com/gabrielsouza80/SwagLabs-Playwright-Java.git</connection>
+    <developerConnection>scm:git:ssh://git@github.com/gabrielsouza80/SwagLabs-Playwright-Java.git</developerConnection>
   </scm>
 
   <properties>
